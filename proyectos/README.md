@@ -1,11 +1,11 @@
 # :hammer: Proyectos
 
-Este documento detalla las conexiones, configuraciones e instalaciones para poder ejecutar los distintos proyectos mencionados aqui.
+Este documento detalla las conexiónes, configuraciones e instalaciones para poder ejecutar los distintos proyectos mencionados aqui.
 
 1. Proyecto solicitud contraseña para activar relé
 2. Proyecto
 
-Esta carpeta contiene ejemplos practicos para la conexion y uso del:
+Esta carpeta contiene ejemplos practicos para la conexión y uso del:
 
 - Teclado matricial
 - LCD 16x2 I2C
@@ -28,7 +28,7 @@ Esta carpeta contiene ejemplos practicos para la conexion y uso del:
 | --------------------------------- | ----------------------------------------------------------------------------------------------- |
 | Raspberry Pi 5                    | GPIO habilitado, I2C/SPI activos                                                                |
 | Pantalla LCD 16x2 + I2C           | Módulo con dirección común `0x27`                                                               |
-| Teclado Matricial de membrana 3x4 | Conexion Standard GPIO                                                                          |
+| Teclado Matricial de membrana 3x4 | Conexión Standard GPIO                                                                          |
 | Relé                              | Dispositivo electromecánico que funciona como un interruptor controlado por una señal eléctrica |
 | Cables jumper                     | Para conexión de los displays                                                                   |
 
@@ -156,7 +156,7 @@ pip install RPLCD smbus2
 
 ---
 
-## 1.5 :round_pushpin: Coneccion de modulos
+## 1.5 :round_pushpin: Conexión de módulos
 
 En este punto se especificará en que pines debe ir conectado los modulos y sensores a la placa Raspberry Pi 5
 
@@ -186,21 +186,21 @@ En este punto se especificará en que pines debe ir conectado los modulos y sens
   | VCC | 5V | 2 o 4 |
   | GND | GND | 6 |
 
-- Conexion Raspberry Pi 5
+- Conexión Raspberry Pi 5
 
 ## ![Montaje 1](assets/montaje1.jpeg)
 
 ## ![Montaje 3](assets/montaje3.jpeg)
 
-- Conexion Teclado Membrana 3x4
+- Conexión Teclado Membrana 3x4
 
 ## ![Montaje 2](assets/montaje2.jpeg)
 
-- Conexion Display LCD y Relé
+- Conexión Display LCD y Relé
 
 ## ![Montaje 4](assets/montaje4.jpeg)
 
-- Conexion Relé
+- Conexión Relé
 
 ## ![Montaje 5](assets/montaje5.jpeg)
 
