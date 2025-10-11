@@ -268,7 +268,7 @@ Aqui podemos visualizar el archivo num_keyboard_password.py en la lista de archi
 python num_keyboard_password.py
 ```
 
-podemos ver en la pantalla LCD el texto "Ingrese Clave", la clave correcta para activar el Relé es 1234
+podemos ver en la pantalla LCD el texto "Ingrese Clave", la clave correcta para activar el Relé es 1235
 
 - ## ![Ejecucion 1](assets/ejecucion_proyecto1.jpeg)
 
